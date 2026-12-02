@@ -169,22 +169,27 @@
     .eyebrow{font-size:7.5pt;margin-bottom:5px}.availability{margin-top:6px;font-size:8.5pt}
     .hero-aside{padding-left:14px}.avatar{width:44px;height:44px;border-radius:7px;margin-bottom:8px}
     .contact-list{font-size:8.5pt;gap:1px}
-    .highlights{margin-top:7px}.highlight{padding:6px 11px}.highlight strong{font-size:9.5pt;margin-bottom:1px}.highlight span{font-size:7.5pt}
+    .highlights{margin-top:7px;border:0;border-radius:0;background:none}
+    .highlight{padding:2px 11px}.highlight strong{font-size:9.5pt;margin-bottom:1px}.highlight span{font-size:7.5pt}
     .resume-section{grid-template-columns:78px minmax(0,1fr);gap:13px;padding:9px 0}
     h2{font-size:11pt;margin:2px 0}.section-index{font-size:7.5pt}
     h3{font-size:10pt}.date{font-size:7.5pt}.entry-role{font-size:8.5pt;margin:2px 0 5px}
     .entry-head{break-after:avoid;margin-bottom:2px}.section-heading{break-after:avoid}
     .experience + .experience{padding-top:8px;margin-top:8px}
-    .project,.project-card{padding:7px 10px;border-radius:3px;break-inside:avoid}
+    .project,.project-card{padding:0;border:0;border-radius:0;background:none;break-inside:avoid}
+    .project-card + .project-card{margin-top:0;padding-top:8px;border-top:1px solid var(--line)}
+    .project-type{margin-bottom:3px}
     h4{font-size:9.5pt;margin-bottom:2px}.project p,.bullets,.skill-row dd{font-size:8.5pt}
     .bullets{margin-top:3px}.bullets li + li{margin-top:2px}
     .result{font-size:8.5pt!important;margin-top:3px!important}
-    .tag{font-size:7pt;padding:1px 6px}.tags{margin-top:4px;gap:5px}
-    .project-card + .project-card{margin-top:7px}
-    summary{display:none}details{margin-top:3px}details .bullets{font-size:7.8pt}
+    .tags{display:none!important}
+    summary{display:block;font-size:8.5pt;font-weight:650;margin-top:4px;list-style:none}
+    summary::marker{display:none}
+    summary::after{content:"："}
+    details{margin-top:3px}details .bullets{font-size:7.8pt;margin-top:1px}
     .skill-row{padding:5px 0;grid-template-columns:78px 1fr;gap:12px}.skill-row dt{font-size:8.8pt}.skill-row dd small,.courses{font-size:7.8pt;margin-top:1px}
     .education-desc{font-size:8.8pt;margin-top:2px}.courses{margin-top:4px}
-    .pub-item + .pub-item{margin-top:8px;padding-top:8px}
+    .pub-item + .pub-item{margin-top:8px;padding-top:8px;border-top:0}
   }
 </style>
 </head>
