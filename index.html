@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <title>姚欣杰 · AI 应用与智能体开发</title>
-<meta name="description" content="姚欣杰，2027 届数据科学与大数据技术本科生，专注 AI 应用与智能体开发。三段 AI 开发实习，具备 RAG、多智能体编排与全栈系统交付经验。">
+<meta name="description" content="姚欣杰，2027 届数据科学与大数据技术本科生，专注 RAG 与智能问答系统。三段 AI 开发实习，获软件著作权登记与发明专利申请。">
 <meta property="og:title" content="姚欣杰 · AI 应用与智能体开发">
-<meta property="og:description" content="2027 届 · RAG 与多智能体系统 · 从业务需求到全栈交付">
+<meta property="og:description" content="2027 届 · RAG 与智能问答系统 · 从业务需求到全栈交付">
 <meta property="og:type" content="profile">
 <link rel="icon" href="avatar.jpg">
 <script>
@@ -111,6 +111,7 @@
   .skills{margin:0}
   .education-desc{font-size:14px;color:var(--soft);margin:8px 0 0}
   .courses{color:var(--muted);font-size:12px;margin-top:12px}
+  .pub-item + .pub-item{border-top:1px solid var(--line);margin-top:24px;padding-top:24px}
   .contact-banner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 32px;background:var(--surface);border:1px solid var(--line);border-radius:12px;margin:18px 0 40px}
   .contact-banner p{margin:4px 0 0;font-size:13px;color:var(--soft)}
   .contact-banner strong{font-size:16px}
@@ -155,32 +156,35 @@
     .footer-inner{display:block}.footer-inner span{display:block;margin-top:4px}
   }
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-  @page{size:A4;margin:14mm}
+  @page{size:A4;margin:12mm 14mm}
   @media print{
     :root,html[data-theme="dark"]{color-scheme:light;--bg:#fff;--surface:#fff;--text:#111;--soft:#333;--muted:#555;--line:#ccc;--accent:#214b8a;--tint:#fff}
-    body{font-size:10pt;line-height:1.5;background:#fff}
+    body{font-size:9pt;line-height:1.4;background:#fff}
     .wrap{width:100%;max-width:none}
-    .topbar,.hero-links,.contact-banner,footer,.section-en{display:none!important}
-    .hero{padding:0 0 16px}
-    .hero-panel{padding:0 0 16px;border:0;border-radius:0;grid-template-columns:1fr 210px;gap:24px}
+    .topbar,.hero-links,.contact-banner,footer,.section-en,.skip{display:none!important}
+    .hero{padding:0 0 8px}
+    .hero-panel{padding:0 0 8px;border:0;border-radius:0;grid-template-columns:1fr 200px;gap:18px}
     .hero-panel::before{display:none}
-    h1{font-size:26pt}.role{font-size:13pt}.intro{font-size:10pt;line-height:1.6}
-    .eyebrow{font-size:8pt;margin-bottom:8px}.availability{margin-top:10px;font-size:9pt}
-    .hero-aside{padding-left:18px}.avatar{width:52px;height:52px;border-radius:8px;margin-bottom:10px}
-    .contact-list{font-size:9pt;gap:2px}
-    .highlights{margin-top:0}.highlight{padding:10px 14px}.highlight strong{font-size:10pt}.highlight span{font-size:8pt}
-    .resume-section{grid-template-columns:85px minmax(0,1fr);gap:16px;padding:18px 0}
-    h2{font-size:12pt}.section-index{font-size:8pt}
-    h3{font-size:11pt}.date{font-size:8pt}.entry-role{font-size:9pt;margin-bottom:9px}
-    .entry-head{break-after:avoid}.section-heading{break-after:avoid}
-    .experience + .experience{padding-top:16px;margin-top:16px}
-    .project,.project-card{padding:12px 14px;border-radius:4px;break-inside:avoid}
-    h4{font-size:10pt}.project p,.bullets,.skill-row dd{font-size:9pt}
-    .result{font-size:9pt!important}.tag{font-size:8pt}.tags{margin-top:8px}
-    .project-card + .project-card{margin-top:12px}
-    summary{display:none}details{margin-top:6px}details .bullets{font-size:8.5pt}
-    .skill-row{padding:9px 0;grid-template-columns:85px 1fr}.skill-row dt{font-size:9pt}.skill-row dd small,.courses{font-size:8pt}
-    .education-desc{font-size:9pt}
+    h1{font-size:21pt;margin-bottom:6px}.role{font-size:12pt;margin-bottom:6px}.intro{font-size:9pt;line-height:1.5}
+    .eyebrow{font-size:7.5pt;margin-bottom:5px}.availability{margin-top:6px;font-size:8.5pt}
+    .hero-aside{padding-left:14px}.avatar{width:44px;height:44px;border-radius:7px;margin-bottom:8px}
+    .contact-list{font-size:8.5pt;gap:1px}
+    .highlights{margin-top:7px}.highlight{padding:6px 11px}.highlight strong{font-size:9.5pt;margin-bottom:1px}.highlight span{font-size:7.5pt}
+    .resume-section{grid-template-columns:78px minmax(0,1fr);gap:13px;padding:9px 0}
+    h2{font-size:11pt;margin:2px 0}.section-index{font-size:7.5pt}
+    h3{font-size:10pt}.date{font-size:7.5pt}.entry-role{font-size:8.5pt;margin:2px 0 5px}
+    .entry-head{break-after:avoid;margin-bottom:2px}.section-heading{break-after:avoid}
+    .experience + .experience{padding-top:8px;margin-top:8px}
+    .project,.project-card{padding:7px 10px;border-radius:3px;break-inside:avoid}
+    h4{font-size:9.5pt;margin-bottom:2px}.project p,.bullets,.skill-row dd{font-size:8.5pt}
+    .bullets{margin-top:3px}.bullets li + li{margin-top:2px}
+    .result{font-size:8.5pt!important;margin-top:3px!important}
+    .tag{font-size:7pt;padding:1px 6px}.tags{margin-top:4px;gap:5px}
+    .project-card + .project-card{margin-top:7px}
+    summary{display:none}details{margin-top:3px}details .bullets{font-size:7.8pt}
+    .skill-row{padding:5px 0;grid-template-columns:78px 1fr;gap:12px}.skill-row dt{font-size:8.8pt}.skill-row dd small,.courses{font-size:7.8pt;margin-top:1px}
+    .education-desc{font-size:8.8pt;margin-top:2px}.courses{margin-top:4px}
+    .pub-item + .pub-item{margin-top:8px;padding-top:8px}
   }
 </style>
 </head>
@@ -191,7 +195,7 @@
     <a class="brand" href="#top">姚欣杰<span>RESUME / 2027</span></a>
     <div class="bar-actions">
       <nav class="nav" aria-label="简历导航">
-        <a href="#internships">实习</a><a href="#projects">项目</a><a href="#skills">技能</a><a class="secondary-nav" href="#education">教育</a>
+        <a href="#internships">实习</a><a href="#projects">项目</a><a href="#skills">技能</a><a class="secondary-nav" href="#education">教育</a><a class="secondary-nav" href="#research">科研</a>
       </nav>
       <button class="theme-btn" id="themeBtn" type="button" aria-label="切换至深色主题" aria-pressed="false" title="切换主题">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.5 13.5A8.5 8.5 0 0 1 10.5 3.5a8.5 8.5 0 1 0 10 10Z"/></svg>
@@ -205,11 +209,10 @@
       <p class="eyebrow">AI APPLICATIONS & AGENT ENGINEERING</p>
       <h1>姚欣杰</h1>
       <p class="role">AI 应用 / 智能体开发工程师</p>
-      <p class="intro">2027 届数据科学与大数据技术本科生，拥有三段 AI 开发实习经历。专注 RAG 与多智能体系统，能够贯通业务需求、后端服务与前端交互，将 AI 能力落地为可交付的应用。</p>
+      <p class="intro">2027 届数据科学与大数据技术本科生，拥有三段 AI 开发实习经历。专注 RAG 与智能问答系统，贯通业务需求、后端服务与数据链路，已获软件著作权登记一项、发明专利申请一项（第 4 发明人）。</p>
       <div class="availability"><span class="status-dot" aria-hidden="true"></span>开放实习 / 校招机会 · 广州</div>
       <div class="hero-links">
         <a class="button primary" href="resume.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>PDF 简历</a>
-        <a class="button" href="https://github.com/jjunnry" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
       </div>
     </div>
     <div class="hero-aside">
@@ -224,7 +227,7 @@
   </div>
   <div class="highlights" aria-label="核心经验">
     <div class="highlight"><strong>三段 AI 开发实习</strong><span>覆盖 GIS、语音交互与专利业务</span></div>
-    <div class="highlight"><strong>多智能体应用生成</strong><span>规划、并行开发、自动验收与修复</span></div>
+    <div class="highlight"><strong>RAG 与智能问答系统</strong><span>50 万字语料库与 10 万+ 向量块知识库建设</span></div>
     <div class="highlight"><strong>全栈交付经验</strong><span>从接口与前端到测试、部署和运维</span></div>
   </div>
 </header>
@@ -234,70 +237,113 @@
     <div>
       <article class="experience">
         <div class="entry-head"><h3>广州市奇之信息科技有限公司</h3><span class="date">2026.09 — 至今</span></div>
-        <p class="entry-role">AI 应用开发实习 · 多智能体系统与全栈交付</p>
-        <div class="project">
-          <h4>专利侵权风险检测平台</h4>
-          <p>基于 FastAPI + Django/DRF 编排专利、商标、版权与诉讼等 <strong>5 类检测线路</strong>，聚合 10+ 国内外数据源；结合 DINOv2 视觉匹配与 LLM 流式分析，输出风险等级、证据链与数据源审计信息。</p>
-          <p class="result"><span class="result-label">工程落地</span>接入 4 类电商监控来源，打通认证、钱包计费与运营后台。</p>
-          <details><summary>技术实现</summary><ul class="bullets"><li>接入 USPTO、Signa.so、CourtListener 及以图搜图等数据源；以 NDJSON 流式返回分析结果。</li><li>开发 eBay、Shopify Global Catalog、京东联盟及大淘客监控 Worker，处理 OAuth 刷新、数据源回退与密钥脱敏。</li></ul></details>
-        </div>
-        <div class="project">
-          <h4>专利应用一键生成器</h4>
-          <p>基于 Codex TypeScript SDK 构建多智能体系统：主代理规划，前后端子代理并行开发，评审代理独立检查，完成“上传专利 → 生成可运行全栈应用”的端到端流程。</p>
-          <p class="result"><span class="result-label">任务实测</span>一次真实专利任务在无人干预下用时 84 分钟完成，通过 85 项代码测试与 21 项浏览器检查。</p>
-          <details><summary>技术实现</summary><ul class="bullets"><li>串联真实构建、Playwright 页面与接口检查、模型视觉复核，失败后自动修复，最多执行 6 轮。</li><li>使用非 root、只读文件系统及 seccomp 的 Docker 容器隔离生成任务。</li></ul></details>
-        </div>
-        <div class="project">
-          <h4>舆情风险研训管理平台</h4>
-          <p>独立开发 Next.js + FastAPI + SQLite 全栈平台，覆盖课程、考试竞赛、演练复盘与积分排行等 <strong>9 个业务模块</strong>，支持管理员、学员双端及局域网多人访问。</p>
-          <p class="result"><span class="result-label">交付配套</span>本地知识检索助手、数据库迁移、回归测试及一键备份恢复。</p>
-        </div>
-        <div class="tags" aria-label="相关技术"><span class="tag">FastAPI</span><span class="tag">Codex SDK</span><span class="tag">Next.js</span><span class="tag">Docker</span><span class="tag">Playwright</span></div>
+        <p class="entry-role">AI 应用开发实习 · 专利风险检测方向</p>
+        <ul class="bullets">
+          <li>负责<strong>专利侵权风险检测平台</strong>后端开发，覆盖 5 类检测线路编排、10+ 国内外数据源聚合，以及认证、钱包计费、运营后台等业务模块打通。</li>
+          <li>维护专利数据采集爬虫与<strong>百万级专利库</strong>的入库更新，保障检测数据源的覆盖面与时效性。</li>
+          <li>搭建 AI 辅助内容生产流程：基于 Agent Skills 沉淀视频剪辑能力，部署 TTS 语音合成服务供视频配音使用。</li>
+        </ul>
+        <div class="tags" aria-label="相关技术"><span class="tag">FastAPI</span><span class="tag">Django/DRF</span><span class="tag">DINOv2</span><span class="tag">LLM</span></div>
       </article>
       <article class="experience">
         <div class="entry-head"><h3>广东省城乡规划设计研究院</h3><span class="date">2026.01 — 2026.07</span></div>
-        <p class="entry-role">AI 智能体开发实习 · GIS 领域问答</p>
-        <ul class="bullets"><li>基于 Dify + MCP 从 0 到 1 搭建 GIS 智能问答系统，集成 <strong>50 万字专业语料与 70+ 空间网格指标</strong>，支持自然语言空间分析与选址推荐；系统已交付用于内部业务咨询。</li><li>采用父子分段策略优化长文本 RAG 检索，处理多源空间数据的语义对齐；开发 Text-to-SQL 工作流，让业务人员通过对话查询空间数据库。</li></ul>
+        <p class="entry-role">AI 智能体开发实习 · GIS 选址问答</p>
+        <ul class="bullets">
+          <li>负责 <strong>GIS 选址问答推荐系统</strong>从 0 到 1 搭建，承担数据库、语料库与问答链路的设计与开发。</li>
+          <li>对接业务人员梳理光伏选址指标体系，将自然语言问答、空间数据查询与推荐模型串接为完整业务流程。</li>
+        </ul>
         <div class="tags"><span class="tag">Dify</span><span class="tag">MCP</span><span class="tag">RAG</span><span class="tag">Text-to-SQL</span></div>
       </article>
       <article class="experience">
         <div class="entry-head"><h3>广州恒巨信息科技有限公司</h3><span class="date">2025.07 — 2025.09</span></div>
         <p class="entry-role">AI 智能体开发实习 · 语音交互</p>
-        <ul class="bullets"><li>主导 AI 外呼调解系统后端开发，基于 Dify 与阿里云语音 API 打通呼叫、语音识别、智能应答与语音合成链路，<strong>在两个月内完成试运行并交付</strong>。</li><li>处理外呼 API 与 Dify 的异步通信及数据转换，以状态机管理对话上下文，支持 3—5 分钟语音交互；通过提示词迭代优化调解流程。</li></ul>
-        <div class="tags"><span class="tag">Dify</span><span class="tag">阿里云语音 API</span><span class="tag">状态机</span></div>
+        <ul class="bullets">
+          <li>主导 <strong>AI 智能外呼调解平台</strong>后端开发，负责阿里云语音服务集成、外呼任务与 AI 对话状态管理及数据库设计。</li>
+        </ul>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">阿里云语音 API</span><span class="tag">Dify</span></div>
       </article>
     </div>
   </section>
   <section class="resume-section" id="projects" aria-labelledby="projects-title">
-    <div class="section-heading"><span class="section-index">02</span><h2 id="projects-title">代表项目</h2><span class="section-en">SELECTED PROJECTS</span></div>
+    <div class="section-heading"><span class="section-index">02</span><h2 id="projects-title">项目经历</h2><span class="section-en">PROJECTS</span></div>
     <div>
       <article class="project-card">
-        <p class="project-type">校企合作 · Agent 工作流与知识检索</p>
-        <div class="entry-head"><h3>GIS 智能问答系统</h3><span class="date">2025.07 — 至今</span></div>
-        <ul class="bullets"><li>基于 LangGraph + Dify + DeepSeek 设计“意图识别 → 多路检索 → 推理生成”工作流，支持政策与业务数据统一问答。</li><li>清洗解析 <strong>500+ 份政策文件</strong>，构建 10 万+ 向量块知识库；优化语义检索、重排与提示词，支持复杂政策的交叉解读，系统达到企业验收标准。</li></ul>
-        <div class="tags"><span class="tag">LangGraph</span><span class="tag">RAG</span><span class="tag">DeepSeek</span><span class="tag">Vue 3</span></div>
+        <p class="project-type">广州市奇之信息科技有限公司 · 实习项目</p>
+        <div class="entry-head"><h3>专利侵权风险检测平台</h3><span class="date">2026.09 — 至今</span></div>
+        <ul class="bullets">
+          <li>基于 FastAPI + Django/DRF 编排专利、商标、版权、诉讼、外观 <strong>5 类检测线路</strong>，聚合 10+ 国内外数据源；结合 DINOv2 视觉匹配与 LLM 流式分析，输出风险等级、证据链与数据源审计信息。</li>
+          <li>接入 <strong>4 类电商监控来源</strong>，检测国内外同款商品、监控爆款抄袭；打通认证、钱包计费与运营后台。</li>
+        </ul>
+        <p class="result"><span class="result-label">结果</span>核心功能开发完成并通过公司内部演示；百万级专利库单次检测 8 秒内响应；支持输出 FTO（自由实施）分析报告，目前处于上线前准备阶段。</p>
+        <details><summary>技术实现</summary><ul class="bullets"><li>接入 USPTO、Signa.so、CourtListener 及以图搜图等数据源；以 NDJSON 流式返回分析结果。</li><li>开发 eBay、Shopify Global Catalog、京东联盟及大淘客监控 Worker，处理 OAuth 刷新、数据源回退与密钥脱敏。</li></ul></details>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">Django/DRF</span><span class="tag">DINOv2</span><span class="tag">NDJSON</span></div>
       </article>
       <article class="project-card">
-        <p class="project-type">个人全栈项目 · 独立设计、开发与部署</p>
-        <div class="entry-head"><h3>星育智桥</h3><span class="date">2024.10 — 2025.10</span></div>
-        <p class="education-desc">儿童自闭症智能评估与康复平台</p>
-        <ul class="bullets"><li>独立完成 <strong>14 个业务模块</strong>，前端采用 Web Components，后端基于 Python 标准库构建 HTTP 服务；对接 Dify 实现 AI 评估与 SSE 流式对话。</li><li>实现 JWT 双令牌、三级权限与 HMAC 签名；编写 <strong>160+ pytest 测试用例</strong>，完成 Nginx + HTTPS 生产部署。</li></ul>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Web Components</span><span class="tag">SSE</span><span class="tag">pytest</span><span class="tag">Nginx</span></div>
+        <p class="project-type">广东省城乡规划设计研究院 · 实习项目</p>
+        <div class="entry-head"><h3>GIS 选址问答推荐系统</h3><span class="date">2026.01 — 2026.07</span></div>
+        <ul class="bullets">
+          <li>面向光伏选址场景：用户通过问答考察 <strong>70+ 空间指标</strong>并筛选重点指标，系统从数据库提取指标数据，经推荐模型输出 geohash 粒度的适宜建设位置。</li>
+          <li>负责数据库、<strong>50 万字语料库</strong>与问答链路建设：采用父子分段优化长文本 RAG 检索与多源空间数据语义对齐，开发 Text-to-SQL 工作流支持对话查询空间数据库。</li>
+        </ul>
+        <p class="result"><span class="result-label">结果</span>交付规划院内部使用，完成项目演示，辅助选址咨询业务。</p>
+        <div class="tags"><span class="tag">Dify</span><span class="tag">MCP</span><span class="tag">RAG</span><span class="tag">Text-to-SQL</span></div>
+      </article>
+      <article class="project-card">
+        <p class="project-type">校企合作项目 · 项目负责人</p>
+        <div class="entry-head"><h3>GIS 智能问答系统</h3><span class="date">2025.07 — 2026.11</span></div>
+        <ul class="bullets">
+          <li>基于 LangGraph + Dify + DeepSeek 设计<strong>“意图识别 → 多路检索 → 推理生成”</strong>工作流，支持政策文件与业务数据统一问答。</li>
+          <li>独立完成知识库建设：清洗解析 <strong>500+ 份政策文件</strong>，构建 10 万+ 向量块知识库；优化语义检索、重排与提示词，支持复杂政策的交叉解读。</li>
+        </ul>
+        <p class="result"><span class="result-label">结果</span>系统达到企业验收标准，获国家软件著作权登记（2026.06）。</p>
+        <div class="tags"><span class="tag">LangGraph</span><span class="tag">Dify</span><span class="tag">DeepSeek</span><span class="tag">RAG</span><span class="tag">Vue 3</span></div>
+      </article>
+      <article class="project-card">
+        <p class="project-type">广州恒巨信息科技有限公司 · 实习项目</p>
+        <div class="entry-head"><h3>AI 智能外呼调解平台</h3><span class="date">2025.07 — 2025.09</span></div>
+        <ul class="bullets">
+          <li>基于 FastAPI 集成阿里云三方外呼服务，实现外呼电话的创建与发起，维护外呼任务与 AI 对话状态。</li>
+          <li>基于 Dify 搭建调解智能体，按业务场景设计提示词工程并快速迭代；将裁判文书网案件与法条文本 Embedding 后存入 <strong>Milvus</strong>，实现类案推荐与法条推荐接口。</li>
+        </ul>
+        <p class="result"><span class="result-label">结果</span>两个月内完成全流程开发，达到试运行成功。</p>
+        <div class="tags"><span class="tag">FastAPI</span><span class="tag">阿里云语音 API</span><span class="tag">Dify</span><span class="tag">Milvus</span></div>
+      </article>
+      <article class="project-card">
+        <p class="project-type">个人实践项目 · 独立设计、开发与部署（已上线）</p>
+        <div class="entry-head"><h3>星育智桥 · 儿童自闭症智能评估与康复平台</h3><span class="date">2024.10 — 2025.10</span></div>
+        <ul class="bullets">
+          <li>面向自闭症儿童家长与教师的评估与康复平台，独立完成从需求设计、开发到部署的完整交付；对接 Dify 实现 <strong>AI 评估对话与 SSE 流式交互</strong>。</li>
+        </ul>
+        <p class="result"><span class="result-label">结果</span>完成 Nginx + HTTPS 生产部署，已在线运行至今。</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Web Components</span><span class="tag">Dify</span><span class="tag">SSE</span></div>
       </article>
     </div>
   </section>
   <section class="resume-section" id="skills" aria-labelledby="skills-title">
     <div class="section-heading"><span class="section-index">03</span><h2 id="skills-title">核心技能</h2><span class="section-en">CAPABILITIES</span></div>
     <dl class="skills">
-      <div class="skill-row"><dt>AI 应用</dt><dd>Dify、LangGraph、RAG、MCP、Codex SDK<small>智能体编排、语义检索与重排、Text-to-SQL、流式交互</small></dd></div>
-      <div class="skill-row"><dt>后端与数据</dt><dd>Python、FastAPI、REST API、SQL、向量数据库<small>第三方 API 集成、异步任务、认证与权限设计</small></dd></div>
-      <div class="skill-row"><dt>前端开发</dt><dd>JavaScript、Vue 3、Next.js、Web Components<small>业务页面开发、接口联调与 SSE 流式展示</small></dd></div>
-      <div class="skill-row"><dt>工程交付</dt><dd>Git、Docker、Linux、Nginx、pytest、Playwright<small>自动化测试、容器隔离、HTTPS 部署与备份恢复</small></dd></div>
+      <div class="skill-row"><dt>AI 应用</dt><dd>Dify、LangGraph、RAG、MCP<small>智能体编排、语义检索与重排、Text-to-SQL、流式交互</small></dd></div>
+      <div class="skill-row"><dt>后端与数据</dt><dd>Python、FastAPI、REST API、SQL、Milvus<small>第三方 API 集成、异步任务、数据库设计</small></dd></div>
+      <div class="skill-row"><dt>前端开发</dt><dd>JavaScript、Vue 3、Web Components<small>业务页面开发、接口联调与 SSE 流式展示</small></dd></div>
+      <div class="skill-row"><dt>工程交付</dt><dd>Git、Docker、Linux、Nginx、pytest<small>自动化测试、HTTPS 部署与备份恢复</small></dd></div>
     </dl>
   </section>
   <section class="resume-section" id="education" aria-labelledby="education-title">
     <div class="section-heading"><span class="section-index">04</span><h2 id="education-title">教育背景</h2><span class="section-en">EDUCATION</span></div>
     <div><div class="entry-head"><h3>广东第二师范学院</h3><span class="date">2023.09 — 2027.06</span></div><p class="education-desc">数据科学与大数据技术 · 本科 · 2027 届</p><p class="courses">相关课程：数据结构与算法、数据库系统原理、软件工程、机器学习、深度学习、Linux 体系与编程</p></div>
+  </section>
+  <section class="resume-section" id="research" aria-labelledby="research-title">
+    <div class="section-heading"><span class="section-index">05</span><h2 id="research-title">科研成果</h2><span class="section-en">RESEARCH & IP</span></div>
+    <div>
+      <div class="pub-item">
+        <div class="entry-head"><h3>发明专利 · 第 4 发明人</h3><span class="date">2026.11</span></div>
+        <p class="education-desc">《一种自然语言驱动的公共绿地智能选址推荐方法及系统》· 国家知识产权局受理中（申请号 202611786242.7）</p>
+      </div>
+      <div class="pub-item">
+        <div class="entry-head"><h3>软件著作权</h3><span class="date">2026.06</span></div>
+        <p class="education-desc">《地理空间知识推理问答系统（GIS 智能问答系统）V1.0》· 登记号 2026SR0682412</p>
+      </div>
+    </div>
   </section>
   <div class="contact-banner"><div><strong>期待参与有实际业务价值的 AI 项目</strong><p>开放 AI 应用 / 智能体开发相关实习与校招机会。</p></div><a class="button" href="mailto:2668669724@qq.com">邮件联系 <span aria-hidden="true">↗</span></a></div>
 </main>
