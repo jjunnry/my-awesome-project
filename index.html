@@ -103,7 +103,7 @@
   .steps li::marker{color:var(--muted)}
   .project-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px}
   .project-card + .project-card{margin-top:16px}
-  .project-type{color:var(--accent);font-size:11px;margin:0 0 8px}
+  .project-type{color:var(--accent);font-size:11px;margin:0}
   .skill-row{display:grid;grid-template-columns:105px 1fr;gap:18px;padding:15px 0;border-bottom:1px solid var(--line)}
   .skill-row:first-child{padding-top:0}
   .skill-row:last-child{border-bottom:0;padding-bottom:0}
@@ -179,7 +179,7 @@
     .experience + .experience{padding-top:8px;margin-top:8px}
     .project,.project-card{padding:0;border:0;border-radius:0;background:none;break-inside:avoid}
     .project-card + .project-card{margin-top:0;padding-top:8px;border-top:1px solid var(--line)}
-    .project-type{margin-bottom:3px}
+    .project-type{margin:0}
     h4{font-size:9.5pt;margin-bottom:2px}.project p,.bullets,.skill-row dd{font-size:8.5pt}
     .bullets{margin-top:3px}.bullets li + li{margin-top:2px}
     .result{font-size:8.5pt!important;margin-top:3px!important}
@@ -276,8 +276,8 @@
     <div class="section-heading"><span class="section-index">02</span><h2 id="projects-title">项目经历</h2><span class="section-en">PROJECTS</span></div>
     <div>
       <article class="project-card">
-        <p class="project-type">广州市奇之信息科技有限公司 · 实习项目</p>
         <div class="entry-head"><h3>专利侵权风险检测平台</h3><span class="date">2026.09 — 至今</span></div>
+        <p class="project-type">广州市奇之信息科技有限公司 · 实习项目</p>
         <ol class="steps">
           <li>项目基于 FastAPI + Django/DRF 编排专利、商标、版权、诉讼、外观 <strong>5 类检测线路</strong>，聚合 USPTO、CourtListener 等 <strong>10+ 国内外数据源</strong>，结合 DINOv2 视觉匹配与 LLM 流式分析，以 NDJSON 流式输出风险等级、证据链与数据源审计信息。</li>
           <li>开发 eBay、Shopify Global Catalog、京东联盟、大淘客 <strong>4 类电商监控 Worker</strong>，检测国内外同款商品、监控爆款抄袭，处理 OAuth 刷新、数据源回退与密钥脱敏；打通认证、钱包计费与运营后台等业务模块。</li>
@@ -286,8 +286,8 @@
         <div class="tags"><span class="tag">FastAPI</span><span class="tag">Django/DRF</span><span class="tag">DINOv2</span><span class="tag">NDJSON</span></div>
       </article>
       <article class="project-card">
-        <p class="project-type">广东省城乡规划设计研究院 · 实习项目</p>
         <div class="entry-head"><h3>GIS 选址问答推荐系统</h3><span class="date">2026.01 — 2026.07</span></div>
+        <p class="project-type">广东省城乡规划设计研究院 · 实习项目</p>
         <ol class="steps">
           <li>项目基于 Dify + MCP 从 0 到 1 搭建面向光伏选址的问答推荐系统：用户通过对话考察 <strong>70+ 空间指标</strong>并筛选重点指标，系统从数据库提取指标数据，经推荐模型输出 geohash 粒度的适宜建设位置，辅助规划选址决策。</li>
           <li>构建覆盖规划法规、技术规范与规划文本的 <strong>50 万字语料库</strong>，经多来源解析清洗与条款级结构化后入库，使检索结果可溯源至原文，保障问答的专业性与可信度。</li>
@@ -297,8 +297,8 @@
         <div class="tags"><span class="tag">Dify</span><span class="tag">MCP</span><span class="tag">RAG</span><span class="tag">Text-to-SQL</span></div>
       </article>
       <article class="project-card">
-        <p class="project-type">校企合作项目 · 项目负责人</p>
         <div class="entry-head"><h3>GIS 智能问答系统</h3><span class="date">2025.07 — 2026.11</span></div>
+        <p class="project-type">校企合作项目 · 项目负责人</p>
         <ol class="steps">
           <li>作为项目负责人，基于 LangGraph + Dify + DeepSeek 设计<strong>“意图识别 → 多路检索 → 推理生成”</strong>的 Agent 工作流，按问题类型分流：事实型问题走快速通道秒级返回，交叉解读型走多轮检索与推理、1 分钟内返回，兼顾响应速度与回答深度。</li>
           <li>采用向量语义检索、关键词匹配与政策元数据过滤的<strong>多路召回</strong>策略，经重排后再生成，提升复杂政策交叉解读的准确性。</li>
@@ -308,8 +308,8 @@
         <div class="tags"><span class="tag">LangGraph</span><span class="tag">Dify</span><span class="tag">DeepSeek</span><span class="tag">RAG</span><span class="tag">Vue 3</span></div>
       </article>
       <article class="project-card">
-        <p class="project-type">广州恒巨信息科技有限公司 · 实习项目</p>
         <div class="entry-head"><h3>AI 智能外呼调解平台</h3><span class="date">2025.07 — 2025.09</span></div>
+        <p class="project-type">广州恒巨信息科技有限公司 · 实习项目</p>
         <ol class="steps">
           <li>项目基于 FastAPI 集成阿里云三方外呼服务，实现外呼电话的创建与发起；通过格式转换层对接语音识别结果与 Dify 对话流，解决外呼事件回调与同步请求的<strong>衔接</strong>问题。</li>
           <li>设计<strong>状态机</strong>管理 3—5 分钟长通话的对话上下文，支持状态持久化、中断恢复与超时兜底，确保长时多轮语音交互的稳定性与连贯性。</li>
@@ -320,8 +320,8 @@
         <div class="tags"><span class="tag">FastAPI</span><span class="tag">阿里云语音 API</span><span class="tag">Dify</span><span class="tag">Milvus</span></div>
       </article>
       <article class="project-card">
-        <p class="project-type">个人实践项目 · 独立设计、开发与部署（已上线）</p>
         <div class="entry-head"><h3>星育智桥 · 儿童自闭症智能评估与康复平台</h3><span class="date">2024.10 — 2025.10</span></div>
+        <p class="project-type">个人实践项目 · 独立设计、开发与部署（已上线）</p>
         <ol class="steps">
           <li>项目面向自闭症儿童家长与康复教师，提供量表评估、AI 辅助评估与康复咨询功能，独立完成从需求设计、前后端开发到部署上线的完整交付。</li>
           <li>对接 Dify 实现 <strong>AI 智能评估与 SSE 流式对话</strong>，服务端做代理转发，保障 API 密钥与儿童敏感数据不落前端。</li>
