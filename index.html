@@ -70,11 +70,12 @@
   .button.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
   html[data-theme="dark"] .button.primary{color:#111720}
   .button svg{width:15px;height:15px}
-  .highlights{display:grid;grid-template-columns:repeat(3,1fr);margin-top:24px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
-  .highlight{padding:20px 26px}
-  .highlight + .highlight{border-left:1px solid var(--line)}
-  .highlight strong{display:block;font-size:16px;line-height:1.5;font-weight:650;margin-bottom:4px}
-  .highlight span{font-size:12px;color:var(--soft)}
+  .highlights{margin-top:24px;padding:22px 28px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+  .highlights-title{font-size:11px;letter-spacing:.15em;font-weight:650;color:var(--accent);margin:0 0 12px}
+  .adv-list{display:grid;grid-template-columns:1fr 1fr;gap:10px 36px;margin:0;padding-left:20px;color:var(--soft);font-size:14px;line-height:1.75}
+  .adv-list li{padding-left:2px}
+  .adv-list li::marker{color:var(--accent);font-weight:650}
+  .adv-list strong{color:var(--text);font-weight:650}
   .resume-section{display:grid;grid-template-columns:160px minmax(0,1fr);gap:30px;padding:42px 0;border-top:1px solid var(--line)}
   .section-heading{padding-top:3px}
   .section-index{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.1em}
@@ -124,7 +125,6 @@
     .hero-aside{padding-left:24px}
     .resume-section{grid-template-columns:125px minmax(0,1fr);gap:20px}
     .entry-head{flex-wrap:wrap;gap:3px 12px}
-    .highlight{padding:18px}
   }
   @media(max-width:600px){
     html{scroll-padding-top:78px}
@@ -140,10 +140,8 @@
     .hero-aside{border-left:0;border-top:1px solid var(--line);padding:22px 0 0;display:grid;grid-template-columns:60px minmax(0,1fr);gap:18px;align-items:start}
     .avatar{width:60px;height:60px;border-radius:12px;margin:0}
     .contact-list{font-size:12px;gap:5px}
-    .highlights{grid-template-columns:1fr;margin-top:16px}
-    .highlight{padding:13px 20px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-    .highlight strong{font-size:14px;margin:0;min-width:108px}
-    .highlight + .highlight{border-left:0;border-top:1px solid var(--line)}
+    .highlights{margin-top:16px;padding:16px 20px}
+    .adv-list{grid-template-columns:1fr;gap:8px}
     .resume-section{grid-template-columns:1fr;gap:20px;padding:28px 0}
     .section-heading{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:0}
     h2{font-size:18px;margin:0}.section-en{font-size:9px}
@@ -170,8 +168,10 @@
     .eyebrow{font-size:7.5pt;margin-bottom:5px}.availability{margin-top:6px;font-size:8.5pt}
     .hero-aside{padding-left:14px}.avatar{width:64px;height:64px;border-radius:9px;margin-bottom:8px}
     .contact-list{font-size:8.5pt;gap:1px}
-    .highlights{margin-top:7px;border:0;border-radius:0;background:none}
-    .highlight{padding:2px 11px}.highlight strong{font-size:9.5pt;margin-bottom:1px}.highlight span{font-size:7.5pt}
+    .highlights{margin-top:8px;padding:0;border:0;border-radius:0;background:none}
+    .highlights-title{font-size:9pt;margin-bottom:4px}
+    .adv-list{grid-template-columns:1fr 1fr;gap:2px 18px;margin:0;padding-left:14px;font-size:8.5pt;line-height:1.45}
+    .adv-list strong{color:var(--text)}
     .resume-section{grid-template-columns:78px minmax(0,1fr);gap:13px;padding:9px 0}
     h2{font-size:11pt;margin:2px 0}.section-index{font-size:7.5pt}
     h3{font-size:10pt}.date{font-size:7.5pt}.entry-role{font-size:8.5pt;margin:2px 0 5px}
@@ -213,7 +213,7 @@
       <p class="eyebrow">AI APPLICATIONS & AGENT ENGINEERING</p>
       <h1>姚欣杰</h1>
       <p class="role">AI 应用 / 智能体开发工程师</p>
-      <p class="intro">2027 届数据科学与大数据技术本科生，拥有三段 AI 开发实习经历。专注 RAG 与智能问答系统，贯通业务需求、后端服务与数据链路，已获软件著作权登记一项、发明专利申请一项（第 4 发明人）。</p>
+      <p class="intro">2027 届数据科学与大数据技术本科生，三段 AI 开发实习经历，专注 RAG 与智能问答系统。</p>
       <div class="availability"><span class="status-dot" aria-hidden="true"></span>开放实习 / 校招机会 · 广州</div>
       <div class="hero-links">
         <a class="button primary" href="27届姚欣杰简历.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>PDF 简历</a>
@@ -229,10 +229,14 @@
       </address>
     </div>
   </div>
-  <div class="highlights" aria-label="核心经验">
-    <div class="highlight"><strong>三段 AI 开发实习</strong><span>覆盖 GIS、语音交互与专利业务</span></div>
-    <div class="highlight"><strong>RAG 与智能问答系统</strong><span>50 万字语料库与 10 万+ 向量块知识库建设</span></div>
-    <div class="highlight"><strong>全栈交付经验</strong><span>从接口与前端到测试、部署和运维</span></div>
+  <div class="highlights" aria-label="个人优势">
+    <p class="highlights-title">个人优势</p>
+    <ol class="adv-list">
+      <li><strong>三段 AI 开发实习</strong>：覆盖 GIS、语音交互与专利业务，完整经历从 0 到 1 搭建到交付 / 试运行。</li>
+      <li><strong>RAG 与智能问答系统</strong>：50 万字语料库与 10 万+ 向量块知识库建设，系统综合准确率 95%、达到企业验收标准。</li>
+      <li><strong>后端交付能力</strong>：从数据源接入、接口设计到认证计费打通，独立完成生产部署上线。</li>
+      <li><strong>科研成果</strong>：软件著作权 1 项、发明专利申请 1 项（第 4 发明人）。</li>
+    </ol>
   </div>
 </header>
 <main class="wrap" id="main">
