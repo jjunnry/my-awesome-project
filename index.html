@@ -58,6 +58,9 @@
   .intro{color:var(--soft);max-width:570px;margin:0;font-size:15px;line-height:1.95}
   .availability{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--soft);margin-top:22px}
   .status-dot{width:7px;height:7px;border-radius:50%;background:#38836b}
+  .hero-stack{margin-top:16px}
+  .hero-stack-title{font-size:11px;letter-spacing:.15em;font-weight:650;color:var(--accent);margin:0 0 6px}
+  .hero-stack-line{margin:0;color:var(--soft);font-size:13.5px;line-height:1.85}
   .hero-aside{display:flex;flex-direction:column;align-items:flex-start;padding-left:30px;border-left:1px solid var(--line)}
   .avatar{width:76px;height:76px;border-radius:16px;object-fit:cover;background:var(--tint);margin-bottom:18px}
   .contact-list{display:grid;gap:6px;font-size:13px;color:var(--soft);font-style:normal;overflow-wrap:anywhere}
@@ -104,9 +107,7 @@
   .project-card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px}
   .project-card + .project-card{margin-top:16px}
   .project-type{color:var(--accent);font-size:11px;margin:0}
-  .tech-stack{margin:0}
-  .tech-stack p{margin:0;color:var(--soft);font-size:14px}
-  .tech-stack p + p{margin-top:6px}
+
   .education-desc{font-size:14px;color:var(--soft);margin:8px 0 0}
   .courses{color:var(--muted);font-size:12px;margin-top:12px}
   .pub-item + .pub-item{border-top:1px solid var(--line);margin-top:24px;padding-top:24px}
@@ -145,7 +146,6 @@
     h3{font-size:16px}.entry-role{margin-bottom:14px}
     .project,.project-card{padding:18px}
     .project p,.bullets{font-size:13px}
-    .tech-stack p{font-size:13px}
     .contact-banner{align-items:flex-start;flex-direction:column;padding:24px;gap:16px;margin-bottom:28px}
     .footer-inner{display:block}.footer-inner span{display:block;margin-top:4px}
   }
@@ -181,8 +181,9 @@
     .tags{display:none!important}
     .steps{font-size:8.5pt;margin-top:4px}
     .steps li + li{margin-top:3px}
-    .tech-stack p{font-size:9pt;margin:0}
-    .tech-stack p + p{margin-top:3px}
+    .hero-stack{margin-top:7px}
+    .hero-stack-title{font-size:8pt;margin-bottom:2px}
+    .hero-stack-line{font-size:8.5pt;line-height:1.5}
     .courses{font-size:7.8pt;margin-top:1px}
     .education-desc{font-size:8.8pt;margin-top:2px}.courses{margin-top:4px}
     .pub-item + .pub-item{margin-top:8px;padding-top:8px;border-top:0}
@@ -196,7 +197,7 @@
     <a class="brand" href="#top">姚欣杰<span>RESUME / 2027</span></a>
     <div class="bar-actions">
       <nav class="nav" aria-label="简历导航">
-        <a href="#internships">实习</a><a href="#projects">项目</a><a href="#skills">技术栈</a><a class="secondary-nav" href="#education">教育</a><a class="secondary-nav" href="#research">科研</a>
+        <a href="#internships">实习</a><a href="#projects">项目</a><a class="secondary-nav" href="#education">教育</a><a class="secondary-nav" href="#research">科研</a>
       </nav>
       <button class="theme-btn" id="themeBtn" type="button" aria-label="切换至深色主题" aria-pressed="false" title="切换主题">
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.5 13.5A8.5 8.5 0 0 1 10.5 3.5a8.5 8.5 0 1 0 10 10Z"/></svg>
@@ -212,6 +213,12 @@
       <p class="role">AI 应用 / 智能体开发工程师</p>
       <p class="intro">2027 届数据科学与大数据技术本科生，三段 AI 开发实习经历，专注 RAG 与智能问答系统。</p>
       <div class="availability"><span class="status-dot" aria-hidden="true"></span>开放实习 / 校招机会 · 广州</div>
+      <div class="hero-stack" aria-label="技术栈">
+        <p class="hero-stack-title">技术栈</p>
+        <p class="hero-stack-line">Dify、LangGraph、RAG、MCP</p>
+        <p class="hero-stack-line">FastAPI、SQL、Milvus</p>
+        <p class="hero-stack-line">Git、Docker、Linux、Nginx、Vue 3</p>
+      </div>
       <div class="hero-links">
         <a class="button primary" href="27届姚欣杰简历.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>PDF 简历</a>
       </div>
@@ -328,20 +335,12 @@
       </article>
     </div>
   </section>
-  <section class="resume-section" id="skills" aria-labelledby="skills-title">
-    <div class="section-heading"><span class="section-index">03</span><h2 id="skills-title">技术栈</h2><span class="section-en">TECH STACK</span></div>
-    <div class="tech-stack">
-      <p>Dify、LangGraph、RAG、MCP</p>
-      <p>FastAPI、SQL、Milvus</p>
-      <p>Git、Docker、Linux、Nginx、Vue 3</p>
-    </div>
-  </section>
   <section class="resume-section" id="education" aria-labelledby="education-title">
-    <div class="section-heading"><span class="section-index">04</span><h2 id="education-title">教育背景</h2><span class="section-en">EDUCATION</span></div>
+    <div class="section-heading"><span class="section-index">03</span><h2 id="education-title">教育背景</h2><span class="section-en">EDUCATION</span></div>
     <div><div class="entry-head"><h3>广东第二师范学院</h3><span class="date">2023.09 — 2027.06</span></div><p class="education-desc">数据科学与大数据技术 · 本科 · 2027 届</p><p class="courses">相关课程：数据结构与算法、数据库系统原理、软件工程、机器学习、深度学习、Linux 体系与编程</p></div>
   </section>
   <section class="resume-section" id="research" aria-labelledby="research-title">
-    <div class="section-heading"><span class="section-index">05</span><h2 id="research-title">科研成果</h2><span class="section-en">RESEARCH & IP</span></div>
+    <div class="section-heading"><span class="section-index">04</span><h2 id="research-title">科研成果</h2><span class="section-en">RESEARCH & IP</span></div>
     <div>
       <div class="pub-item">
         <div class="entry-head"><h3>发明专利 · 第 4 发明人</h3><span class="date">2026.11</span></div>
